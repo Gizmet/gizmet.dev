@@ -25,7 +25,7 @@ class Page(HTMLParser):
 
 def main():
     errors=[]; files=list(SITE.rglob('*.html')); pages={p:Page(p.read_text()) for p in files}
-    if len(files)!=15: errors.append(f'Expected 15 public HTML pages; got {len(files)}')
+    if len(files)!=16: errors.append(f'Expected 16 public HTML pages; got {len(files)}')
     for path,page in pages.items():
         for key in ('description','og:title','og:description','og:image','og:url'):
             if not page.meta.get(key): errors.append(f'{path}: missing {key}')
@@ -50,7 +50,7 @@ def main():
     for path in excluded_assets(SITE):
         errors.append(f'Excluded preview asset present: {path.relative_to(SITE)}')
     urls=[n.text for n in ET.parse(SITE/'sitemap.xml').findall('.//{*}loc')]
-    if len(urls)!=15: errors.append('Sitemap must have 15 routes')
+    if len(urls)!=16: errors.append('Sitemap must have 16 routes')
     df=(SITE/'research/docuforge/index.html').read_text().lower()
     for term in ('five mile','screenshots','client material','df-process','cleared example'):
         if term in df: errors.append(f'DocuForge contains removed material: {term}')
