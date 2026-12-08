@@ -88,3 +88,5 @@
 @media(max-width:760px){.research-feature{padding:48px 4vw 42px}.feature-intro{grid-template-columns:1fr;gap:21px;padding-bottom:27px}.feature-heading h2{font-size:clamp(62px,14vw,90px);margin-top:14px}.feature-intro-copy .research-question{font-size:clamp(25px,6vw,34px);max-width:30ch}.research-feature .feature-explanation{margin-top:25px}.feature-publication-footer{grid-template-columns:90px minmax(0,1fr);gap:17px;padding-top:24px}.feature-paper-title{font-size:17px}.feature-paper-meta{font-size:12px}.feature-paper-links{gap:10px 18px}}
 
 @media(max-width:760px){.research-feature{padding-top:38px}.feature-intro{gap:16px;padding-bottom:20px}.feature-heading h2{margin-top:10px}.feature-intro-links{margin-top:16px}.research-feature .feature-explanation{margin-top:18px}}
+
+@media(max-width:520px){.practice-grid{grid-template-columns:minmax(0,1fr)}.practice-grid h3{font-size:clamp(28px,9.4vw,45px)}}

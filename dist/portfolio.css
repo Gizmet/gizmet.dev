@@ -47,7 +47,7 @@ blockquote cite{display:block;font-family:'DM Sans',Arial,sans-serif;font-size:1
 .portfolio-intro{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8vw;padding-top:92px;padding-bottom:100px}
 .portfolio-intro .section-head{display:block;margin:0}.portfolio-intro .section-head h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(40px,4.7vw,76px);font-weight:600;line-height:1.08;letter-spacing:-.055em}.portfolio-intro .section-head p{margin-top:20px;text-align:left}.intro-copy p{font-size:clamp(17px,1.45vw,22px);line-height:1.57;max-width:790px;margin:0 0 22px}.intro-links{display:flex;flex-wrap:wrap;gap:20px 34px;margin-top:35px}.intro-links a,.text-link{font-size:15px;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:7px}
 .selected-intro{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.3vw,36px);line-height:1.3;letter-spacing:-.035em;max-width:1000px;margin:25px 0 70px}
-.production-docuforge{margin-top:42px;padding-top:40px;padding-bottom:0}
+.production-proofhouse{margin-top:42px;padding-top:40px;padding-bottom:0}
 .filmography-section{padding:72px 4vw 82px;background:#e9eae2;scroll-margin-top:20px}.filmography-section .section-head{padding-bottom:22px;border-bottom:1px solid var(--line)}.filmography-grid{margin-top:28px}.filmography-row{display:grid;grid-template-columns:110px minmax(0,1fr) 85px;align-items:start;gap:28px;padding:23px 0;border-bottom:1px solid var(--line)}.filmography-year{font-family:'Space Grotesk',sans-serif;font-size:28px;letter-spacing:-.04em;color:#62665b}.filmography-row h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.2vw,34px);line-height:1.16;letter-spacing:-.04em;margin:0 0 8px}.filmography-row p{font-size:15px;line-height:1.5;margin:0;max-width:760px;color:#50554b}.filmography-row a{justify-self:end;font-size:13px;font-weight:700;border-bottom:1px solid currentColor;padding-bottom:4px;white-space:nowrap}.filmography-note{max-width:760px;margin:25px 0 0;font-size:13px;line-height:1.55;color:#62665b}
 .offer-grid{padding-top:50px}.offer-grid h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,2.8vw,43px);line-height:1.1;letter-spacing:-.045em;margin:25px 0}.offer-grid p{max-width:400px}.offer-grid small{display:block;border-top:1px solid #ffffff30;padding-top:19px;margin-top:25px;max-width:400px;color:#aeb1a5;font-size:12px;line-height:1.55}
 .ai-section{background:var(--yellow);padding-top:80px;padding-bottom:90px;scroll-margin-top:20px}.ai-section .section-head{padding-bottom:22px;border-bottom:1px solid #11120f55}.ai-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:8vw;padding-top:20px}.ai-grid h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(42px,5vw,80px);line-height:1.05;letter-spacing:-.06em;margin:0}.ai-grid p{font-size:clamp(17px,1.5vw,22px);line-height:1.56;margin:0 0 24px}.ai-grid .text-link{display:inline-block;margin-top:15px}
@@ -173,19 +173,19 @@ header nav a:not(.nav-contact):hover,header nav a:not(.nav-contact):focus-visibl
 .treatment-end cite{font-size:12px;color:#606458}
 
 /* Research and its separate public DocuForge overview read as one chapter. */
-.research-docuforge{background:var(--ink);color:var(--paper);margin-top:clamp(55px,6vw,95px);padding:clamp(23px,3vw,48px);border:0;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(27px,4vw,70px)}
-.research-docuforge .production-image{background:#22271f}
-.research-docuforge .production-image img{aspect-ratio:1672/941;object-fit:contain}
-.research-docuforge .production-body{padding-top:4px}
-.research-docuforge .kicker{color:var(--yellow)}
-.research-docuforge h3{font-size:clamp(40px,4.5vw,72px);margin:20px 0 19px}
-.research-docuforge p{font-size:clamp(16px,1.25vw,19px);color:#e3e4da}
-.research-docuforge p strong{color:var(--yellow)}
-.research-docuforge .role-label{border-color:#ffffff5c;color:#bdc0b4}
-.research-docuforge .role-label strong{color:var(--paper)}
-.research-docuforge .project-links a{border-color:var(--yellow);color:var(--paper)}
-.research-docuforge .project-links a:hover{color:var(--yellow);opacity:1}
-.research-docuforge .production-image-caption{font-size:11px;color:#c6c9ba}
+.research-proofhouse{background:var(--ink);color:var(--paper);margin-top:clamp(55px,6vw,95px);padding:clamp(23px,3vw,48px);border:0;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(27px,4vw,70px)}
+.research-proofhouse .production-image{background:#22271f}
+.research-proofhouse .production-image img{aspect-ratio:1672/941;object-fit:contain}
+.research-proofhouse .production-body{padding-top:4px}
+.research-proofhouse .kicker{color:var(--yellow)}
+.research-proofhouse h3{font-size:clamp(40px,4.5vw,72px);margin:20px 0 19px}
+.research-proofhouse p{font-size:clamp(16px,1.25vw,19px);color:#e3e4da}
+.research-proofhouse p strong{color:var(--yellow)}
+.research-proofhouse .role-label{border-color:#ffffff5c;color:#bdc0b4}
+.research-proofhouse .role-label strong{color:var(--paper)}
+.research-proofhouse .project-links a{border-color:var(--yellow);color:var(--paper)}
+.research-proofhouse .project-links a:hover{color:var(--yellow);opacity:1}
+.research-proofhouse .production-image-caption{font-size:11px;color:#c6c9ba}
 
 /* The person and commission menu appear only after the work. */
 .about-grid{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(30px,6vw,110px)}
@@ -201,7 +201,7 @@ header nav a:not(.nav-contact):hover,header nav a:not(.nav-contact):focus-visibl
   .treatment-lead-copy h3{margin-top:18px}
   .treatment-peek{grid-template-columns:1fr}
   .treatment-peek-image{order:-1}
-  .research-docuforge{grid-template-columns:1fr}
+  .research-proofhouse{grid-template-columns:1fr}
 }
 @media(max-width:700px){
   .about-grid{grid-template-columns:minmax(0,1fr)}
@@ -215,9 +215,9 @@ header nav a:not(.nav-contact):hover,header nav a:not(.nav-contact):focus-visibl
   .treatment-peek{margin-top:48px}
   .treatment-peek h4{margin-top:16px}
   .treatment-end{flex-direction:column}
-  .research-docuforge{margin-top:55px;padding:20px 18px 30px}
-  .research-docuforge h3{font-size:45px}
-  .research-docuforge p{font-size:16px}
+  .research-proofhouse{margin-top:55px;padding:20px 18px 30px}
+  .research-proofhouse h3{font-size:clamp(26px,9.4vw,45px)}
+  .research-proofhouse p{font-size:16px}
   .commission-list{grid-template-columns:1fr}
   .filmography-disclosure summary{align-items:baseline}
 }
@@ -234,6 +234,7 @@ header nav a:not(.nav-contact):hover,header nav a:not(.nav-contact):focus-visibl
   header nav a:nth-child(3),header nav a:nth-child(4){display:inline-block}
   header nav .nav-contact{position:absolute;right:4vw;top:17px;margin:0;padding:8px 12px}
 }
+@media(max-width:355px){header nav{flex-wrap:wrap;justify-content:flex-start;column-gap:12px;row-gap:10px}}
 
 /* Documentary signoff: one dark passage for release context and collaborator voice. */
 .platforms{padding-top:22px;padding-bottom:7px}

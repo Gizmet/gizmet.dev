@@ -25,7 +25,7 @@ class Page(HTMLParser):
 
 def main():
     errors=[]; files=list(SITE.rglob('*.html')); pages={p:Page(p.read_text()) for p in files}
-    if len(files)!=16: errors.append(f'Expected 16 public HTML pages; got {len(files)}')
+    if len(files)!=17: errors.append(f'Expected 16 public pages and one redirect; got {len(files)} HTML files')
     for path,page in pages.items():
         for key in ('description','og:title','og:description','og:image','og:url'):
             if not page.meta.get(key): errors.append(f'{path}: missing {key}')
@@ -51,9 +51,12 @@ def main():
         errors.append(f'Excluded preview asset present: {path.relative_to(SITE)}')
     urls=[n.text for n in ET.parse(SITE/'sitemap.xml').findall('.//{*}loc')]
     if len(urls)!=16: errors.append('Sitemap must have 16 routes')
-    df=(SITE/'research/docuforge/index.html').read_text().lower()
-    for term in ('five mile','screenshots','client material','df-process','cleared example'):
-        if term in df: errors.append(f'DocuForge contains removed material: {term}')
+    service='https://gizmet.dev/proofhouse/'
+    legacy=pages[SITE/'research/docuforge/index.html']
+    if service not in urls or legacy.canonical!=service or legacy.meta.get('robots')!='noindex,follow':
+        errors.append('Check the Proofhouse URL, sitemap and legacy redirect')
+    if 'url=/proofhouse/' not in (SITE/'research/docuforge/index.html').read_text():
+        errors.append('Legacy service link must redirect to /proofhouse/')
     if errors: raise SystemExit('\n'.join(errors))
-    print(f'PASS: {len(files)} public pages, metadata, local targets, image attributes, confidentiality guards and release exclusions.')
+    print(f'PASS: {len(files)} HTML files, metadata, local targets, image attributes, confidentiality guards and release exclusions.')
 if __name__=='__main__': main()

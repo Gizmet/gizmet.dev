@@ -3,6 +3,9 @@
 EXCLUDED_ROUTES = ('demos', 'portal', 'visual-work/digital')
 
 EXCLUDED_ASSET_PATTERNS = (
+    'assets/productions/docuforge-feature.png',
+    'assets/responsive/assets/productions/docuforge-feature-*.webp',
+    'assets/social/research-docuforge.jpg',
     'assets/ember.webp',
     'assets/otherwhere.webp',
     'assets/still.webp',
