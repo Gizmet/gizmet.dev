@@ -25,11 +25,13 @@ class Page(HTMLParser):
 
 def main():
     errors=[]; files=list(SITE.rglob('*.html')); pages={p:Page(p.read_text()) for p in files}
-    if len(files)!=17: errors.append(f'Expected 16 public pages and one redirect; got {len(files)} HTML files')
+    if len(files)!=20: errors.append(f'Expected 19 public pages and one redirect; got {len(files)} HTML files')
     for path,page in pages.items():
         for key in ('description','og:title','og:description','og:image','og:url'):
             if not page.meta.get(key): errors.append(f'{path}: missing {key}')
         if not page.canonical: errors.append(f'{path}: missing canonical')
+        for link in ('/company/', '/terms/', '/privacy/', '/privacy/#cookies', 'https://find-and-update.company-information.service.gov.uk/company/16852616'):
+            if link not in page.links: errors.append(f'{path}: missing company or policy link {link}')
         if '—' in path.read_text(): errors.append(f'{path}: em dash')
         for img in page.images:
             if img.get('src') and ('alt' not in img or not img.get('width') or not img.get('height')):
@@ -50,7 +52,7 @@ def main():
     for path in excluded_assets(SITE):
         errors.append(f'Excluded preview asset present: {path.relative_to(SITE)}')
     urls=[n.text for n in ET.parse(SITE/'sitemap.xml').findall('.//{*}loc')]
-    if len(urls)!=16: errors.append('Sitemap must have 16 routes')
+    if len(urls)!=19: errors.append('Sitemap must have 19 routes')
     service='https://gizmet.dev/proofhouse/'
     legacy=pages[SITE/'research/docuforge/index.html']
     if service not in urls or legacy.canonical!=service or legacy.meta.get('robots')!='noindex,follow':

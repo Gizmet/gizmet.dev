@@ -24,6 +24,7 @@
 #background a {text-decoration:underline;text-underline-offset:.18em}
 #background h2 {font-size:clamp(1.85rem,4.8vw,5rem)}
 .enquiry {background:var(--yellow);border:0}
+.enquiry p a {text-decoration:underline;text-underline-offset:.17em}
 .terms strong {font-size:1.6rem}
 .mail {display:inline-block;margin:1rem}
 .registration {padding-block:26px}

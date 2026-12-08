@@ -1,0 +1,6 @@
+.company-disclosure {box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px;padding:22px 4vw;border-top:1px solid #45463e;background:#191b16;color:#f6f6f0;font:400 14px/1.6 'DM Sans',Arial,sans-serif;letter-spacing:normal;text-align:left}
+.company-disclosure p {font:inherit;color:inherit;margin:0}
+.company-disclosure-links {display:flex;flex-wrap:wrap;gap:8px 20px}
+.company-disclosure a {color:inherit;text-decoration:underline;text-underline-offset:.2em}
+.company-disclosure a:focus-visible {outline:2px solid #e3ff00;outline-offset:3px}
+@media print {.company-disclosure{background:white;color:black;border-color:#aaa;font-size:9pt}.company-disclosure-links{display:none}}
